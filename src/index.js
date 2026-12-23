@@ -1,4 +1,4 @@
-// Here's a comment
+// Here's a comments
 function sayHi(name) {
   return `Hello ${name}`
 }
